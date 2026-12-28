@@ -54,6 +54,17 @@
         </div>
         {{- end }}
 
+        {{- with site.Params.news }}
+        <section class="home-news">
+            <h2>Recent</h2>
+            <ul>
+                {{- range . }}
+                <li><span class="news-date">{{ .date }}</span><span class="news-text">{{ .text | markdownify }}</span></li>
+                {{- end }}
+            </ul>
+        </section>
+        {{- end }}
+
         {{- with site.Params.homeImage }}
         <img class="home-feature-img" src="{{ . }}" alt="{{ site.Params.homeImageAlt | default "" }}" loading="lazy" />
         {{- end }}

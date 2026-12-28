@@ -3,13 +3,41 @@
 <article class="post-single">
   <h1 class="page-title">{{ .Title }}</h1>
 
+  {{- /* Optional pipeline: a row of numbered steps, each with a picture and one line of text */}}
+  {{- with .Params.pipeline }}
+  <ol class="pipeline">
+    {{- range $i, $s := . }}
+    <li class="pipeline-step">
+      <div class="pipeline-head"><span class="pipeline-num">{{ add $i 1 }}</span>{{ $s.title }}</div>
+      <img src="{{ $s.src }}" alt="{{ $s.alt | default $s.title }}" loading="lazy" width="720" height="540">
+      <p>{{ $s.text }}</p>
+    </li>
+    {{- end }}
+  </ol>
+  {{- end }}
+
+  {{- /* Optional main image shown full width above the text */}}
+  {{- with .Params.hero }}
+  <figure class="project-hero">
+    <a href="{{ . }}"><img src="{{ . }}" alt="{{ $.Params.heroAlt | default $.Title }}"></a>
+    {{- with $.Params.heroCaption }}
+    <figcaption>{{ . | safeHTML }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- end }}
+
   <div class="content-wrapper">
     <div class="text-section">
       {{ .Content }}
 
-      {{- with .Params.pub }}
+      {{- if or .Params.pub .Params.pubs }}
       <hr style="margin-top: 2.2rem;">
+      {{- with .Params.pub }}
       <p style="font-size: 0.9rem;">{{ . | safeHTML }}</p>
+      {{- end }}
+      {{- range .Params.pubs }}
+      <p style="font-size: 0.9rem;">{{ . | safeHTML }}</p>
+      {{- end }}
       {{- end }}
     </div>
 

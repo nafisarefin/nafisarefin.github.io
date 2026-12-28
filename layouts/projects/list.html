@@ -10,9 +10,10 @@
 
 <div class="project-grid">
   {{- range .Pages.ByWeight }}
+  {{- $t := .Title }}
   <a class="project-card" href="{{ .Permalink }}">
     {{- with .Params.thumb }}
-    <img class="project-image" src="{{ . }}" alt="{{ $.Title }}">
+    <img class="project-image" src="{{ . }}" alt="{{ $t }}" loading="lazy">
     {{- end }}
     <div class="project-info">
       <div class="project-title">{{ .Title }}</div>

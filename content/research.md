@@ -12,7 +12,7 @@ I develop patient-specific computational models and image-based digital twins of
 - Lagrangian Particle Tracking (LPT)
 
 ### ■ Scientific Computing & Predictive Modeling
-- Deep learning–based image segmentation
+- Deep learning based image segmentation
 - Uncertainty quantification
 - Reduced-order modeling
 - Physics-informed machine learning
@@ -25,6 +25,13 @@ I develop patient-specific computational models and image-based digital twins of
 
 ---
 
-**Current focus (Texas A&M University — Cardiovascular Pathomechanics Lab, Texas Medical Center):** building uncertainty-quantification frameworks for FEA/FSI models of coronary artery biomechanics, deep-learning CTA segmentation to characterize geometric uncertainty in digital twins, and coupled 3D–0D reduced-order models with Windkessel/RCR boundary conditions to improve patient-specific FFR-CT prediction using photon-counting CT, in direct collaboration with clinicians.
+### What I am working on now
+
+*Texas A&M University, Cardiovascular Pathomechanics Lab, Texas Medical Center*
+
+- **Geometric uncertainty in coronary simulations.** How much do FFR-CT and wall shear stress change when the same CT scan is reconstructed slightly differently? I lead a CT-to-simulation pipeline that combines deep learning segmentation, statistical shape modeling, and hundreds of CFD runs to answer that. [Read more](/projects/ffrct/)
+- **Uncertainty quantification methods for vascular models.** A review of where uncertainty enters patient-specific models and how to propagate it, plus a study of uncertainty in pulsatile coronary flow with colleagues in the lab. Both are under review. [Read more](/projects/uq-review/)
+- **Photon-counting CT.** Working with clinicians at Houston Methodist to test whether sharper CT images reduce uncertainty in FFR-CT.
+- **Stroke risk during cardiopulmonary bypass.** Continuing my Ph.D. work with Dr. Bryan Good on how cannula placement and pump settings steer emboli toward the brain. [Cannula orientation](/projects/cannula/) and [aorta to Circle of Willis](/projects/aortacow/)
 
 See my [research projects](/projects/) and [publications](/publications/) for details.

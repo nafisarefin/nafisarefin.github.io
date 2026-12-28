@@ -34,6 +34,26 @@ enableEmoji = true
   ShowRssButtonInSectionTermList = false
   disableScrollToTop = true
 
+  # ---- "Recent" list on the homepage (newest first). Add, edit or delete entries freely. ----
+  [[params.news]]
+    date = "Dec 2026"
+    text = "Won the research competition at the 20th Annual Pumps & Pipes Symposium in Houston, for [geometric uncertainty quantification of coronary hemodynamics](/projects/ffrct/)."
+  [[params.news]]
+    date = "Nov 2026"
+    text = "Gave a guest lecture on cardiovascular fluid mechanics in BMEN 489/689, a biofluid mechanics course at Texas A&M."
+  [[params.news]]
+    date = "Aug 2026"
+    text = "Served as a poster judge at the 9th Annual Texas A&M BME Graduate Research Symposium."
+  [[params.news]]
+    date = "2026"
+    text = "Presented at the 10th World Congress of Biomechanics in Vancouver."
+  [[params.news]]
+    date = "2026"
+    text = "New paper in *Computer Methods and Programs in Biomedicine* on [emboli transport to abdominal organs](/projects/abdominal/) during cardiopulmonary bypass."
+  [[params.news]]
+    date = "2026"
+    text = "Three manuscripts under review, including a [review of uncertainty quantification in vascular biomechanics](/projects/uq-review/)."
+
   # ---- Homepage (PaperMod "profile mode") ----
   [params.profileMode]
     enabled = true
@@ -45,7 +65,7 @@ enableEmoji = true
     subtitle = """
 Hello! I'm Nafis, a Postdoctoral Researcher in the Cardiovascular Pathomechanics Lab at Texas A&M University, based at the Texas Medical Center in Houston.
 
-My research builds patient-specific computational models and image-based digital twins of the cardiovascular system, combining CFD, FSI, and FEA with deep learning and uncertainty quantification to improve clinical decision-making for coronary artery disease and stroke risk.
+My research builds patient-specific computational models and image-based digital twins of the cardiovascular system, combining CFD, FSI, and FEA with deep learning and uncertainty quantification to improve clinical decision-making for coronary artery disease and stroke risk. Right now I am studying how uncertainty in CT-based artery reconstruction changes simulation results such as FFR-CT and wall shear stress, working directly with clinicians at Houston Methodist.
 
 I completed my Ph.D. in Biomedical Engineering at the University of Tennessee, Knoxville, where my dissertation focused on embolic transport and aortic hemodynamics to assess ischemic stroke risk during cardiopulmonary bypass. Earlier, I had my M.S. in Mechanical Engineering from UTS, Australia, and my B.S. in Aerospace Engineering from IIUM, Malaysia. I grew up in Dhaka, Bangladesh.
 """

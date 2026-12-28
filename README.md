@@ -12,6 +12,7 @@ GitHub Pages. **You never edit HTML by hand anymore — you edit the files below
 | I want to change...                     | Edit this file                                   |
 |-----------------------------------------|--------------------------------------------------|
 | Homepage bio, photo, buttons, links     | `hugo.toml` (the `[params.profileMode]` section) |
+| "Recent" news list on the homepage      | `hugo.toml` (the `[[params.news]]` entries)      |
 | Social icons (CV / LinkedIn / email…)   | `hugo.toml` (the `[[params.socialIcons]]` lines) |
 | Top navigation menu                     | `hugo.toml` (the `[[menu.main]]` lines)          |
 | Publications list                       | `content/publications.md`                        |
@@ -19,7 +20,7 @@ GitHub Pages. **You never edit HTML by hand anymore — you edit the files below
 | Contact details                         | `content/contact.md`                             |
 | Conferences                             | `content/conferences.md`                         |
 | Education                               | `content/education.md`                           |
-| CV page (and swap the PDF)              | `content/cv.md` (PDF is `static/cv.pdf`)         |
+| CV page (a web page, no PDF)            | `content/cv.md`                                  |
 | Hobbies                                 | `content/hobbies.md`                             |
 | A project's text / images / citation    | `content/projects/<name>.md`                     |
 | Colors, spacing, custom styles          | `assets/css/extended/custom.css`                 |
@@ -46,6 +47,37 @@ Your project description goes here — as many paragraphs as you like.
 ```
 
 Put the images in `static/projects/myproj/`. The projects grid updates automatically.
+
+### Optional extras for a project page
+
+Add any of these to the top block of a project file:
+
+```markdown
+# One main image, shown full width above the text
+hero: "/projects/myproj/main.png"
+heroCaption: "One sentence describing the image."
+
+# Or a pipeline: numbered steps, each with a picture and one line of text
+pipeline:
+  - title: "Step name"
+    src: "/projects/myproj/step1.jpg"
+    text: "One line about this step."
+
+# More than one related paper (use this instead of `pub`)
+pubs:
+  - 'First paper.'
+  - 'Second paper.'
+```
+
+## Updating the "Recent" list on the homepage
+
+Open `hugo.toml`, find the `[[params.news]]` entries, and copy one to the top:
+
+```toml
+  [[params.news]]
+    date = "Jan 2027"
+    text = "What happened, in one sentence. Links work: [project](/projects/ffrct/)."
+```
 (To leave a project off the grid image, just omit `thumb`; to have no side figures, omit `figures`.)
 
 ## Editing without a computer (easiest)
