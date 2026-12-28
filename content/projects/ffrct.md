@@ -40,4 +40,4 @@ Starting from one patient's coronary CT angiogram, a 3D U-Net trained on the pub
 
 The results show that reconstruction uncertainty alone, with no change in the patient or the physics, produces clear variability in wall shear stress and pressure drop. The goal is a workflow that reports a confidence range next to every simulated value, which is what clinicians need before acting on a number that sits close to a treatment threshold. Next, the same pipeline will be applied to photon-counting CT, in collaboration with clinicians at Houston Methodist, to test whether sharper images reduce this uncertainty.
 
-This is joint work with Christos Georgiadis, Akil Narayan (University of Utah), and Lucas Timmins. It won the research competition at the 20th Annual Pumps & Pipes Symposium in Houston in 2026.
+This is joint work with colleagues at Texas A&M and the University of Utah. It won the research competition at the 20th Annual Pumps & Pipes Symposium in Houston in 2026.

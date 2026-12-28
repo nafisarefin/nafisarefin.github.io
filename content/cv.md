@@ -94,11 +94,4 @@ hideMeta: true
   <li>Engineers Australia (EA)</li>
 </ul>
 
-<h3>Mentorship &amp; Supervision</h3>
-<ul class="cv-list">
-  <li><strong>Ph.D.:</strong> Olivia Dillenbeck (TAMU BME, 2025&ndash;present), Jacob Y. Balster (TAMU BME, 2025&ndash;present)</li>
-  <li><strong>M.S.:</strong> Christos Georgiadis (TAMU EnMed, 2025&ndash;present), Maansi Srinivasan (TAMU BME, 2025&ndash;present)</li>
-  <li><strong>B.S.:</strong> Peter Castillo (TAMU BME, 2026&ndash;present), Alison Cripps (UTK BME, 2023&ndash;2024), Amy Chandler (UTK BME, 2022)</li>
-</ul>
-
 <p style="margin-top:1.6rem; font-size:0.92rem;">See also my <a href="/publications/">publications</a> and <a href="/conferences/">conference presentations</a>.</p>

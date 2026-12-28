@@ -3,9 +3,9 @@ title: "Conference Presentations"
 hideMeta: true
 ---
 
-<figure style="margin:0 auto 1.8rem; max-width:520px; text-align:center;">
-  <img src="/speaking.jpg" alt="Presenting at the Cardiovascular Implant Durability Conference, 2025" style="width:100%; border-radius:8px; border:1px solid #ccc;">
-  <figcaption style="font-size:0.82rem; color:#777; margin-top:0.4rem;">Invited talk at the Cardiovascular Implant Durability Conference (CVID), California, 2025</figcaption>
+<figure style="margin:0 auto 1.8rem; max-width:560px; text-align:center;">
+  <img src="/conferences/confa.png" alt="Nafis Arefin presenting at the ASME Summer Bioengineering Conference, New Mexico, 2025" style="width:100%; border-radius:8px; border:1px solid #ccc;">
+  <figcaption style="font-size:0.82rem; color:#777; margin-top:0.4rem;">Presenting at the ASME Summer Bioengineering Conference, New Mexico, 2025</figcaption>
 </figure>
 
 <div class="conference-container">
@@ -32,7 +32,7 @@ hideMeta: true
     </ul>
   </div>
   <div class="conference-images">
-    <img src="/conferences/confa.png" alt="Presenting a talk at a conference">
+    <img src="/speaking.jpg" alt="Invited talk at the Cardiovascular Implant Durability Conference (CVID), California, 2025">
     <img src="/conferences/confb.png" alt="With colleagues at a conference">
     <img src="/conferences/confc.png" alt="With colleagues at a conference">
     <img src="/conferences/confd.png" alt="With colleagues at a conference">
