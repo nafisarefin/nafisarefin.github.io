@@ -5,13 +5,13 @@ thumb: "/projects/aircraft/project6c.png"
 summary: "Open-source CFD with advanced transition turbulence modeling to predict lift/drag for the Cirrus SR22."
 figures:
   - src: "/projects/aircraft/project6a.png"
-    style: "width: 225%; max-width: 375px;"
+    style: "width: 250%; max-width: 520px;"
   - src: "/projects/aircraft/project6b.png"
-    style: "width: 200%; max-width: 400px;"
+    style: "width: 250%; max-width: 520px;"
   - src: "/projects/aircraft/project6c.png"
-    style: "width: 200%; max-width: 400px;"
+    style: "width: 250%; max-width: 520px;"
   - src: "/projects/aircraft/project6d.png"
-    style: "width: 200%; max-width: 400px;"
+    style: "width: 250%; max-width: 520px;"
 ---
 
 This study investigates the aerodynamic behavior of the Cirrus SR22 light aircraft through CFD simulations using open-source tools. The primary aim was to estimate the coefficient of lift and drag under cruise conditions while validating the results against existing experimental and computational data.

@@ -5,7 +5,7 @@ thumb: "/projects/aortaCow/project4a.png"
 summary: "Validated aorta-to-Circle-of-Willis model linking surgical inflow to cerebral occlusion (stroke) risk during CPB."
 figures:
   - src: "/projects/aortaCow/project4a.png"
-    style: "width: 300%; max-width: 500px;"
+    style: "width: 250%; max-width: 520px;"
 pub: 'N. Arefin, B. Good. Cerebral Occlusion Risk During Cardiopulmonary Bypass: A Validated Aorta-to-Circle-of-Willis Hemodynamic Model. <em>In preparation</em>.'
 ---
 

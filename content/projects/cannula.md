@@ -5,9 +5,9 @@ thumb: "/projects/cannula/project3a.png"
 summary: "Effect of cannula angle on stroke risk and atherosclerotic plaque disruption across pediatric-to-geriatric anatomies."
 figures:
   - src: "/projects/cannula/project3a.png"
-    style: "width: 225%; max-width: 375px;"
+    style: "width: 250%; max-width: 520px;"
   - src: "/projects/cannula/project3b.png"
-    style: "width: 225%; max-width: 375px;"
+    style: "width: 250%; max-width: 520px;"
 pub: 'Arefin N, Good B. Angled Aortic Cannulation Reduces Cerebral Embolic Transport and Adverse Wall Loading During Cardiopulmonary Bypass: A Patient-Specific Hemodynamic Study. <em>Cardiovascular Engineering and Technology</em> (under review). <a href="https://arxiv.org/abs/2601.07881" target="_blank" rel="noopener">Preprint: arXiv:2601.07881</a>'
 ---
 
