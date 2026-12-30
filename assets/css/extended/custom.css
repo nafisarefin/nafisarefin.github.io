@@ -165,7 +165,7 @@ h1.page-title,
 /* ---------- Project pages: one main image above the text ---------- */
 .project-hero {
   margin: 1.6rem 0 0.4rem;
-  width: min(980px, calc(100vw - 2 * var(--gap)));
+  width: min(var(--hero-max, 980px), calc(100vw - 2 * var(--gap)));
   position: relative;
   left: 50%;
   transform: translateX(-50%);

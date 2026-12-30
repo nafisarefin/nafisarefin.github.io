@@ -5,6 +5,7 @@ thumb: "/projects/plaque/thumb.jpg"
 images: ["/projects/plaque/pss-progression.png"]   # picture used when the page is shared as a link
 summary: "Patient-specific finite element models of coronary plaque, testing whether structural stress at baseline predicts where the plaque grows over the following six months."
 hero: "/projects/plaque/pss-progression.png"
+heroMax: "640px"
 heroAlt: "Plaque structural stress computed from co-registered baseline and follow-up IVUS imaging"
 heroCaption: "From co-registered IVUS cross-sections at baseline and six months to plaque structural stress mapped on the reconstructed artery, with per-sector changes in plaque composition."
 ---

@@ -1,6 +1,6 @@
 baseURL = "https://nafisarefin.github.io/"
 languageCode = "en-us"
-title = "Nafis Arefin"
+title = "Nafis M. Arefin"
 theme = "PaperMod"
 enableRobotsTXT = true
 enableEmoji = true
@@ -13,12 +13,12 @@ enableEmoji = true
 
 [params]
   env = "production"
-  author = "Nafis Arefin"
-  description = "Nafis Arefin — Postdoctoral Researcher in cardiovascular biomechanics at Texas A&M University (Texas Medical Center, Houston). Patient-specific CFD, FSI, FEA, digital twins, and machine learning for coronary artery disease and stroke-risk prediction."
+  author = "Nafis M. Arefin"
+  description = "Nafis M. Arefin — Postdoctoral Researcher in cardiovascular biomechanics at Texas A&M University (Texas Medical Center, Houston). Patient-specific CFD, FSI, FEA, digital twins, and machine learning for coronary artery disease and stroke-risk prediction."
 
   # Large photo shown on the homepage, below the bio and buttons
   homeImage = "/speaking.jpg"
-  homeImageAlt = "Nafis Arefin presenting at the Cardiovascular Implant Durability Conference"
+  homeImageAlt = "Nafis M. Arefin presenting at the Cardiovascular Implant Durability Conference"
 
   # Appearance (light theme, no dark-mode toggle — matches the current site)
   defaultTheme = "light"
@@ -57,9 +57,9 @@ enableEmoji = true
   # ---- Homepage (PaperMod "profile mode") ----
   [params.profileMode]
     enabled = true
-    title = "Nafis Arefin"
+    title = "Nafis M. Arefin"
     imageUrl = "headshot.jpg"
-    imageTitle = "Nafis Arefin"
+    imageTitle = "Nafis M. Arefin"
     imageWidth = 180
     imageHeight = 180
     subtitle = """

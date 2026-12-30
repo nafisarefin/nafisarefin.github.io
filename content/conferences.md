@@ -4,7 +4,7 @@ hideMeta: true
 ---
 
 <figure style="margin:0 auto 1.8rem; max-width:500px; text-align:center;">
-  <img src="/speaking.jpg" alt="Nafis Arefin giving an invited talk at the Cardiovascular Implant Durability Conference, California, 2025" style="width:100%; border-radius:8px; border:1px solid #ccc;">
+  <img src="/speaking.jpg" alt="Nafis M. Arefin giving an invited talk at the Cardiovascular Implant Durability Conference, California, 2025" style="width:100%; border-radius:8px; border:1px solid #ccc;">
   <figcaption style="font-size:0.82rem; color:#777; margin-top:0.4rem;">Invited talk at the Cardiovascular Implant Durability Conference (CVID), California, 2025</figcaption>
 </figure>
 

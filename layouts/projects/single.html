@@ -18,7 +18,7 @@
 
   {{- /* Optional main image shown full width above the text */}}
   {{- with .Params.hero }}
-  <figure class="project-hero">
+  <figure class="project-hero"{{ with $.Params.heroMax }} style="--hero-max: {{ . | safeCSS }}"{{ end }}>
     <a href="{{ . }}"><img src="{{ . }}" alt="{{ $.Params.heroAlt | default $.Title }}"></a>
     {{- with $.Params.heroCaption }}
     <figcaption>{{ . | safeHTML }}</figcaption>
