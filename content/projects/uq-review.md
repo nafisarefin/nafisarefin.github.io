@@ -7,7 +7,7 @@ summary: "A review of where uncertainty enters patient-specific vascular models 
 hero: "/projects/uq-review/sources-of-uncertainty.png"
 heroAlt: "Diagram of the sources of uncertainty in a patient-specific coronary artery model"
 heroCaption: "Sources of uncertainty in patient-specific vascular modeling. A marks aleatoric uncertainty (inherent variability) and E marks epistemic uncertainty (limited knowledge)."
-pub: 'N. Arefin, M. Usman, A. Narayan, L. Timmins. Uncertainty Quantification in Patient-Specific Vascular Biomechanics Modeling. <em>Journal of Biomechanics</em> (under review).'
+pub: 'N. Arefin, A. Merrill, M. Usman, S. Al-Kindi, A. Narayan, L. Timmins. Uncertainty Quantification in Patient-Specific Vascular Biomechanics Modeling: Methodological Advances and Practical Considerations. <em>Journal of Biomechanics</em> (under review).'
 ---
 
 Patient-specific simulations are now used to support diagnosis, treatment planning, and device evaluation, with FFR-CT as the best known example. Yet most models are still deterministic. One reconstructed geometry and one set of inputs give one answer, and that answer is reported with no estimate of how reliable it is.

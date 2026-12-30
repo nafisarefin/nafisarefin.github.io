@@ -4,10 +4,6 @@
   <h1>{{ .Title }}</h1>
 </header>
 
-{{- with .Content }}
-<div class="post-content" style="max-width:800px;margin:0 auto 1rem;">{{ . }}</div>
-{{- end }}
-
 <div class="project-grid">
   {{- range .Pages.ByWeight }}
   {{- $t := .Title }}
@@ -24,5 +20,9 @@
   </a>
   {{- end }}
 </div>
+
+{{- with .Content }}
+<div class="post-content" style="max-width:800px;margin:2.4rem auto 0;">{{ . }}</div>
+{{- end }}
 
 {{- end }}

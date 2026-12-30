@@ -6,7 +6,7 @@ hideMeta: true
 For the most current list, see my [Google Scholar](https://scholar.google.com/citations?user=xhOPI6kAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0003-4908-0403) profiles.
 
 ### Journal Articles
-1. **N. Arefin**, M. Usman, A. Narayan, L. Timmins. Uncertainty Quantification in Patient-Specific Vascular Biomechanics Modeling. *Journal of Biomechanics* (under review).
+1. **N. Arefin**, A. Merrill, M. Usman, S. Al-Kindi, A. Narayan, L. Timmins. Uncertainty Quantification in Patient-Specific Vascular Biomechanics Modeling: Methodological Advances and Practical Considerations. *Journal of Biomechanics* (under review).
 2. M. Usman, **N. Arefin**, A. Narayan, L. Timmins. Uncertainty Quantification and Global Sensitivity Analysis of Patient-Specific Coronary Hemodynamics Under Unsteady Flow Conditions. *Computer Methods in Applied Mechanics and Engineering* (under review).
 3. **N. Arefin**, B. Good. Angled Aortic Cannulation Reduces Cerebral Embolic Transport and Adverse Wall Loading During Cardiopulmonary Bypass: A Patient-Specific Hemodynamic Study. *Cardiovascular Engineering and Technology* (under review). Preprint: [arXiv:2601.07881](https://arxiv.org/abs/2601.07881).
 4. **N. Arefin**, B. Good. Emboli Transport in a Full Patient-Specific Aortic Tree: Assessment of Abdominal Organ Injury Risk During Cardiopulmonary Bypass. *Computer Methods and Programs in Biomedicine*, 2026.

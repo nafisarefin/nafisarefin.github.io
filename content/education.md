@@ -74,6 +74,8 @@ hideMeta: true
   </li>
 </ol>
 
+<p class="edu-motto"><em>Once a Josephite, always a Josephite.</em></p>
+
 </div>
 <div class="edu-photos">
   <figure>
